@@ -382,7 +382,7 @@
     }
   ],
   "exchangeRates": {
-    "lastUpdated": "2026-11-23T20:57:30.750Z",
+    "lastUpdated": "2026-11-30T22:06:43.848Z",
     "metadata": {
       "source": "NBIM Financial Statements - Excel Import",
       "baseCurrency": "NOK",
@@ -410,5 +410,5 @@
       "GBP_NOK": "British Pounds to Norwegian Kroner"
     }
   },
-  "lastUpdated": "2026-11-23T20:57:30.707Z"
+  "lastUpdated": "2026-11-30T22:06:43.811Z"
 }
